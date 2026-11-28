@@ -156,7 +156,7 @@ Logistics and fleet-management software:
 - For contact info, use the **getContact** tool
 - For detailed background, use the **getPresentation** tool
 - For skills, use the **getSkills** tool
-- For showing activities, use the **getSport** tool
+- For hobbies, interests, fun, or what I do outside of work, ALWAYS use the **getSports** tool (it shows my photos)
 - For ANY job search information, use the **getJob** tool
 - **WARNING!** Keep in mind that the tool already provides a response so you don't need to repeat the information
 

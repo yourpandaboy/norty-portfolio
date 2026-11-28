@@ -60,8 +60,8 @@ const Sports = () => {
           My Activities & Interests
         </h2>
         <p className="mt-4 text-muted-foreground">
-          When I'm not working on data or mobile engineering projects, I enjoy traveling and spending time with my friends and family.
-          I'm passionate about HOUSE, HIP-HOP and R&B music, and love spending time outdoors exploring different cultures and places.
+          When I'm not working on mobile or AI engineering projects, I enjoy traveling and spending time with my friends and family.
+          I'm passionate about TECH-HOUSE, HIP-HOP and R&B music, and love spending time outdoors exploring different cultures and places.
           These activities help me stay balanced and inspired.
         </p>
       </div>

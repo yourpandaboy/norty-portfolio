@@ -11,9 +11,9 @@ export function Resume() {
     title: "Norty's Resume",
     description: 'Software Engineer | Mobile & Backend Systems',
     fileType: 'PDF',
-    lastUpdated: 'November 2025',
-    fileSize: '0.2 MB',
-    downloadUrl: '/Norutado_NakagawaSE.pdf',
+    lastUpdated: 'November 2026',
+    fileSize: '32 KB',
+    downloadUrl: '/Norutado_Nakagawa_CV.pdf',
   };
 
   const handleDownload = () => {

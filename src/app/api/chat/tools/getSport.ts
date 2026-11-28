@@ -4,7 +4,7 @@ import { z } from "zod";
 
 export const getSports = tool({
   description:
-    "This tool will show some photos of Norutado doing activities and hobbies",
+    "Shows photos of my hobbies, interests and activities outside of work. Use it whenever the user asks about hobbies, interests, fun, free time or life outside work.",
   parameters: z.object({}),
   execute: async () => {
     return "Here are some photos of my activities and interests!";
