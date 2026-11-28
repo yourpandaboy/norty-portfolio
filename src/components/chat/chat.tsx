@@ -115,7 +115,9 @@ const Chat = () => {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const searchParams = useSearchParams();
   const initialQuery = searchParams.get('query');
-  const [autoSubmitted, setAutoSubmitted] = useState(false);
+  // A ref, not state: React strict mode runs effects twice in dev, and state
+  // would not have updated yet, sending the query twice.
+  const autoSubmitted = useRef(false);
   const [loadingSubmit, setLoadingSubmit] = useState(false);
   const [isTalking, setIsTalking] = useState(false);
 
@@ -225,12 +227,12 @@ const Chat = () => {
       videoRef.current.pause();
     }
 
-    if (initialQuery && !autoSubmitted) {
-      setAutoSubmitted(true);
+    if (initialQuery && !autoSubmitted.current) {
+      autoSubmitted.current = true;
       setInput('');
       submitQuery(initialQuery);
     }
-  }, [initialQuery, autoSubmitted]);
+  }, [initialQuery]);
 
   useEffect(() => {
     if (videoRef.current) {
