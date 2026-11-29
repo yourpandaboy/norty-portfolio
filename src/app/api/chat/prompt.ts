@@ -130,10 +130,13 @@ Logistics and fleet-management software:
 - **docomap Mobile**: background location tracking app
 - Also worked on apps for delivery scheduling, QR-based location sharing, emergency tire rescue, alcohol-check management and a desktop report-printing tool
 
-#### ViV - Matchmaking App (Solo ML Project, 2022)
+#### ViV - Matchmaking App (Solo ML Project, 2022; Android rebuild 2026-Present)
 - Data-driven matchmaking using NLP and ML on 60,000 OkCupid dataset
-- Tech: Python, FastAPI, Gensim, Java Mallet, Spacy, NLTK, Docker, Heroku, GCP
+- 2022 version tech: Python, FastAPI, Gensim, Java Mallet, Spacy, NLTK, Docker, Heroku, GCP
 - Topic modeling and classification for user preference matching
+- Now being rebuilt as an Android app in Kotlin: the topic model (19 topics, under 1 MB) runs on the phone through a Kotlin Multiplatform engine, with no server
+- The Kotlin engine is finished and tested against the original Python model on 311 test bios (same word ids, same topic shares)
+- The Android app's screens are still in development and it is not publicly released, so don't claim a finished app, users or an iOS version
 
 #### SmackBang - Flight Recommendation App (Team ML Project, 2022)
 - Flight recommendations with fare prediction and sentiment analysis

@@ -28,8 +28,11 @@ const PROJECT_CONTENT = [
   {
     title: 'ViV',
     description:
-      'A solo-built matchmaking app using a dataset of 60,000 OkCupid profiles. Topic modeling and classification group users by what they write about themselves and match them on shared preferences.',
+      'A solo-built matchmaking app using a dataset of 60,000 OkCupid profiles. Topic modeling and classification group users by what they write about themselves and match them on shared preferences. Now being rebuilt for Android: the topic model runs on the phone through a Kotlin Multiplatform engine, tested against the original Python model. The app screens are in development.',
     techStack: [
+      'Kotlin',
+      'Kotlin Multiplatform',
+      'Android',
       'Python',
       'FastAPI',
       'Gensim',
@@ -41,8 +44,13 @@ const PROJECT_CONTENT = [
       'Heroku',
       'GCP',
     ],
-    date: '2022',
-    images: [{ src: '/upcoming.png', alt: 'ViV matchmaking app preview' }],
+    date: '2022 · Android rebuild 2026 – Present',
+    images: [
+      {
+        src: '/viv-detail.png',
+        alt: 'ViV for Android: pipeline from bio to match, with a concept phone screen',
+      },
+    ],
   },
   {
     title: 'SmackBang',
@@ -59,7 +67,16 @@ const PROJECT_CONTENT = [
       'Streamlit',
     ],
     date: '2022',
-    images: [{ src: '/upcoming.png', alt: 'SmackBang flight recommendation app preview' }],
+    images: [
+      {
+        src: '/smackbang-logo.png',
+        alt: 'SmackBang logo: two travellers meeting at a midpoint on a world map',
+      },
+      {
+        src: '/smackbang-results.png',
+        alt: 'SmackBang results: destinations between Sydney and Tokyo with fares, fare predictions and destination vibe',
+      },
+    ],
   },
 ];
 
@@ -175,16 +192,16 @@ export const data = [
     isClickable: true,
   },
   {
-    category: 'Machine Learning · NLP',
+    category: 'Android · Machine Learning · NLP',
     title: 'ViV',
-    src: '/upcoming.png',
+    src: '/viv-card.png',
     content: <ProjectContent project={{ title: 'ViV' }} />,
     isClickable: true,
   },
   {
     category: 'Machine Learning · Team Project',
     title: 'SmackBang',
-    src: '/upcoming.png',
+    src: '/smackbang-card.png',
     content: <ProjectContent project={{ title: 'SmackBang' }} />,
     isClickable: true,
   },
