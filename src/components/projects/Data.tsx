@@ -187,7 +187,7 @@ export const data = [
   {
     category: 'Mobile App · In Development',
     title: 'NEUER',
-    src: '/upcoming.png',
+    src: '/neuer-card.png',
     content: <ProjectContent project={{ title: 'NEUER' }} />,
     isClickable: true,
   },
